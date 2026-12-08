@@ -1,4 +1,4 @@
-# Project 10: Mapping the Evolution of Energy Priorities Through Text Mining
+# [Project 10: Mapping the Evolution of Energy Priorities Through Text Mining](https://github.com/seydoudia/ml_energy/blob/master/sdia_prj10_executive_summary_analysis.html)
 *25 Years of World Energy Outlook Executive Summaries (1999–2025)*<br>
 🚧 Coming Soon
 
