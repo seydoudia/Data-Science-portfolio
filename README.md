@@ -1,3 +1,8 @@
+# Project 11: Estimating crude oil density conversion factors from international trade data
+🚧 Coming Soon
+
+
+
 # [Project 10: Text mining analysis of 27 Years of World Energy Outlook executive summaries (2026)](https://seydoudia.github.io/ml_energy/sdia_prj10_executive_summary_analysis.html) 
 Speeches, reports and forecasts come and go, but it is often the words themselves that leave the most lasting impression. In this project, we analyse the evolution of the language used in 27 years of World Energy Outlook (WEO) Executive Summaries (1999-2026), one of the most influential publications in the global energy sector. Using text-mining techniques such as word-frequency analysis, CountVectorizer and TF-IDF, we examine how the vocabulary of the WEO has changed over time and how major events have shaped the narrative surrounding future energy systems. The results show that while traditional themes such as oil supply, fossil fuels and resource availability remain central throughout the period, new topics including clean energy, electrification and energy security have become increasingly prominent, reflecting the evolving priorities of the global energy landscape
 By tracking the rise and decline of words and themes across nearly three decades of WEO publications, this analysis provides a unique perspective on how energy priorities have evolved and how the language used to describe the future of energy has adapted to a rapidly changing world.
